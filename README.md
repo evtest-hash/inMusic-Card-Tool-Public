@@ -3,7 +3,7 @@
 - [下载最新版本 DMG](https://github.com/evtest-hash/Focalcrest-Card-Tool-Public/releases/tag/latest)
 - 支持 `macOS 12.0+`；首次打开如被系统拦截，请在访达中右键应用并选择“打开”
 - 本仓库只提供安装包和说明，不包含源码
-- 当前版本来源：`v0.4.0`
+- 当前版本来源：`v0.4.1`
 
 
 产线制作产测卡的 macOS 工具：下载配置、按需从设备提取物料信息，格式化 SD 卡或 U 盘并写入配置文件。
